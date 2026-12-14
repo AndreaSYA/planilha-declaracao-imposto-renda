@@ -30,13 +30,6 @@ O arquivo está dividido em **4 abas principais**, projetadas para manter os dad
 3. Selecione suas instituições financeiras na aba **`INFORMES`** utilizando a lista suspensa e insira os valores atuais.
 4. Registre suas entradas mensais na aba **`NOTAS`**, escolhendo a categoria correspondente (`CNPJ`, `HOLERITES` ou `FREELANCE`).
 
----
-
-## 📸 Capturas de Tela
-
-*(Se você adicionou imagens na pasta `/images`, pode exibi-las aqui usando o formato abaixo — caso contrário, pode apagar esta seção)*
-
-![Visão Geral da Planilha](images/captura1.png)
 
 ---
 
